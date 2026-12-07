@@ -1,0 +1,893 @@
+dataset,day,component,role,tau,nominal,method,returned,n_items,n_admissible,success,silent_failure,esc_necessary,esc_unnecessary,n_selected,evidence,cause_found,cost,objective,selected
+SZCAV,2017-03-18,oa_damper,technician,0.3,False,MST,True,13.0,13.0,0.47,0.53,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-18,oa_damper,technician,0.5,True,MST,True,13.0,13.0,0.38,0.62,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-18,oa_damper,technician,0.5,True,MST_robust_g1,False,13.0,13.0,0.0,0.0,0.08,0.92,,,,,,
+SZCAV,2017-03-18,oa_damper,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.08,0.92,,,,,,
+SZCAV,2017-03-18,oa_damper,technician,0.5,True,greedy_cover,True,13.0,13.0,0.38,0.62,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-18,oa_damper,technician,0.5,True,template_filled,True,13.0,13.0,0.63,0.37,0.0,0.0,3.0,0.0,0.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-18,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2345,,,,
+SZCAV,2017-03-18,oa_damper,technician,0.7,False,MST,True,13.0,13.0,0.24,0.76,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-18,oa_damper,technician,0.9,False,MST,True,13.0,13.0,0.36,0.64,0.0,0.0,2.0,0.0,0.0,0.4,0.2,Supply Air Temperature Heating Set Point; Heating Coil Valve
+SZCAV,2017-03-18,oa_damper,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-18,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-18,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-18,oa_damper,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-18,oa_damper,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-19,oa_damper,technician,0.3,False,MST,True,13.0,13.0,0.55,0.45,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-19,oa_damper,technician,0.5,True,MST,True,13.0,13.0,0.35,0.65,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-19,oa_damper,technician,0.5,True,MST_robust_g1,False,13.0,13.0,0.0,0.0,0.21,0.79,,,,,,
+SZCAV,2017-03-19,oa_damper,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.21,0.79,,,,,,
+SZCAV,2017-03-19,oa_damper,technician,0.5,True,greedy_cover,True,13.0,13.0,0.35,0.65,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-19,oa_damper,technician,0.5,True,template_filled,True,13.0,13.0,0.64,0.36,0.0,0.0,3.0,0.0,0.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-19,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2285,,,,
+SZCAV,2017-03-19,oa_damper,technician,0.7,False,MST,True,13.0,13.0,0.19,0.81,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-19,oa_damper,technician,0.9,False,MST,True,13.0,13.0,0.37,0.63,0.0,0.0,2.0,0.0,0.0,0.4,0.2,Supply Air Temperature Heating Set Point; Heating Coil Valve
+SZCAV,2017-03-19,oa_damper,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.58,0.42,,,,,,
+SZCAV,2017-03-19,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.58,0.42,,,,,,
+SZCAV,2017-03-19,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.58,0.42,,,,,,
+SZCAV,2017-03-19,oa_damper,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.58,0.42,,,,,,
+SZCAV,2017-03-19,oa_damper,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.58,0.42,,,,,,
+SZCAV,2017-03-20,oa_damper,technician,0.3,False,MST,True,13.0,13.0,0.81,0.19,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZCAV,2017-03-20,oa_damper,technician,0.5,True,MST,True,13.0,13.0,0.6,0.4,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZCAV,2017-03-20,oa_damper,technician,0.5,True,MST_robust_g1,False,13.0,13.0,0.0,0.0,0.01,0.99,,,,,,
+SZCAV,2017-03-20,oa_damper,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.01,0.99,,,,,,
+SZCAV,2017-03-20,oa_damper,technician,0.5,True,greedy_cover,True,13.0,13.0,0.6,0.4,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZCAV,2017-03-20,oa_damper,technician,0.5,True,template_filled,True,13.0,13.0,0.93,0.07,0.0,0.0,4.0,1.0,0.0,0.8500000000000001,0.41250000000000003,Supply Air Temperature Heating Set Point; Mixed Air Temperature; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-20,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.245,,,,
+SZCAV,2017-03-20,oa_damper,technician,0.7,False,MST,True,13.0,13.0,0.34,0.66,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZCAV,2017-03-20,oa_damper,technician,0.9,False,MST,True,13.0,13.0,0.39,0.61,0.0,0.0,2.0,0.0,0.0,0.4,0.2,Supply Air Temperature Heating Set Point; Heating Coil Valve
+SZCAV,2017-03-20,oa_damper,facility_manager,0.4,True,MST,True,13.0,7.0,0.74,0.26,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZCAV,2017-03-20,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.02,0.98,,,,,,
+SZCAV,2017-03-20,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.02,0.98,,,,,,
+SZCAV,2017-03-20,oa_damper,facility_manager,0.4,True,greedy_cover,True,13.0,7.0,0.74,0.26,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZCAV,2017-03-20,oa_damper,facility_manager,0.4,True,template_filled,True,13.0,7.0,0.91,0.09,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature Heating Set Point; Outdoor Air Temperature; Mixed Air Temperature
+SZCAV,2017-03-20,oa_damper,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.1425,,,,
+SZCAV,2017-03-21,oa_damper,technician,0.3,False,MST,True,13.0,13.0,0.27,0.73,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-21,oa_damper,technician,0.5,True,MST,True,13.0,13.0,0.22,0.78,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-21,oa_damper,technician,0.5,True,MST_robust_g1,False,13.0,13.0,0.0,0.0,0.09,0.91,,,,,,
+SZCAV,2017-03-21,oa_damper,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.09,0.91,,,,,,
+SZCAV,2017-03-21,oa_damper,technician,0.5,True,greedy_cover,True,13.0,13.0,0.22,0.78,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-21,oa_damper,technician,0.5,True,template_filled,True,13.0,13.0,0.47,0.53,0.0,0.0,3.0,0.0,0.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-21,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.231,,,,
+SZCAV,2017-03-21,oa_damper,technician,0.7,False,MST,True,13.0,13.0,0.18,0.82,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-21,oa_damper,technician,0.9,False,MST,True,13.0,13.0,0.12,0.88,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-21,oa_damper,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.83,0.17,,,,,,
+SZCAV,2017-03-21,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.83,0.17,,,,,,
+SZCAV,2017-03-21,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.83,0.17,,,,,,
+SZCAV,2017-03-21,oa_damper,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.83,0.17,,,,,,
+SZCAV,2017-03-21,oa_damper,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.83,0.17,,,,,,
+SZCAV,2017-03-22,heating_valve,technician,0.3,False,MST,True,13.0,13.0,0.33,0.67,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Outdoor Air Temperature; Mixed Air Temperature
+SZCAV,2017-03-22,heating_valve,technician,0.5,True,MST,True,13.0,13.0,0.21,0.79,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Outdoor Air Damper
+SZCAV,2017-03-22,heating_valve,technician,0.5,True,MST_robust_g1,True,13.0,13.0,0.69,0.31,0.0,0.0,4.0,1.0,0.0,1.05,0.4625,Mixed Air Temperature; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZCAV,2017-03-22,heating_valve,technician,0.5,True,MST_robust_g2,True,13.0,13.0,0.95,0.05,0.0,0.0,6.0,1.0,0.0,1.5,0.675,Outdoor Air Temperature; Mixed Air Temperature; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper; Cooling Coil Valve
+SZCAV,2017-03-22,heating_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.21,0.79,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Outdoor Air Damper
+SZCAV,2017-03-22,heating_valve,technician,0.5,True,template_filled,True,13.0,13.0,0.59,0.41,0.0,0.0,5.0,1.0,1.0,1.1500000000000001,0.5375000000000001,Supply Air Temperature Heating Set Point; Mixed Air Temperature; Outdoor Air Damper; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-22,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,3.0,0.7005,,,,
+SZCAV,2017-03-22,heating_valve,technician,0.7,False,MST,True,13.0,13.0,0.06,0.94,0.0,0.0,4.0,1.0,0.0,0.8999999999999999,0.425,Outdoor Air Temperature; Mixed Air Temperature; Outdoor Air Damper; Exhaust Air Damper
+SZCAV,2017-03-22,heating_valve,technician,0.9,False,MST,True,13.0,13.0,0.14,0.86,0.0,0.0,5.0,1.0,0.0,1.2,0.55,Outdoor Air Temperature; Mixed Air Temperature; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZCAV,2017-03-22,heating_valve,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.72,0.28,,,,,,
+SZCAV,2017-03-22,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.72,0.28,,,,,,
+SZCAV,2017-03-22,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.72,0.28,,,,,,
+SZCAV,2017-03-22,heating_valve,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.72,0.28,,,,,,
+SZCAV,2017-03-22,heating_valve,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.72,0.28,,,,,,
+SZCAV,2017-03-23,heating_valve,technician,0.3,False,MST,True,13.0,13.0,0.56,0.44,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-23,heating_valve,technician,0.5,True,MST,True,13.0,13.0,0.49,0.51,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-23,heating_valve,technician,0.5,True,MST_robust_g1,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-23,heating_valve,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-23,heating_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.49,0.51,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-23,heating_valve,technician,0.5,True,template_filled,True,13.0,13.0,0.51,0.49,0.0,0.0,3.0,1.0,1.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-23,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.315,,,,
+SZCAV,2017-03-23,heating_valve,technician,0.7,False,MST,True,13.0,13.0,0.42,0.58,0.0,0.0,2.0,1.0,0.0,0.6,0.25,Outdoor Air Damper; Cooling Coil Valve
+SZCAV,2017-03-23,heating_valve,technician,0.9,False,MST,True,13.0,13.0,0.45,0.55,0.0,0.0,3.0,1.0,0.0,0.8999999999999999,0.375,Return Air Damper; Exhaust Air Damper; Cooling Coil Valve
+SZCAV,2017-03-23,heating_valve,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.84,0.16,,,,,,
+SZCAV,2017-03-23,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.84,0.16,,,,,,
+SZCAV,2017-03-23,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.84,0.16,,,,,,
+SZCAV,2017-03-23,heating_valve,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.84,0.16,,,,,,
+SZCAV,2017-03-23,heating_valve,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.84,0.16,,,,,,
+SZCAV,2017-03-24,heating_valve,technician,0.3,False,MST,True,13.0,13.0,0.41,0.59,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZCAV,2017-03-24,heating_valve,technician,0.5,True,MST,True,13.0,13.0,0.66,0.34,0.0,0.0,1.0,1.0,1.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-24,heating_valve,technician,0.5,True,MST_robust_g1,True,13.0,13.0,0.99,0.01,0.0,0.0,2.0,1.0,1.0,0.4,0.2,Supply Air Temperature Heating Set Point; Heating Coil Valve
+SZCAV,2017-03-24,heating_valve,technician,0.5,True,MST_robust_g2,True,13.0,13.0,0.99,0.01,0.0,0.0,2.0,1.0,1.0,0.4,0.2,Supply Air Temperature Heating Set Point; Heating Coil Valve
+SZCAV,2017-03-24,heating_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.66,0.34,0.0,0.0,1.0,1.0,1.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-24,heating_valve,technician,0.5,True,template_filled,True,13.0,13.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-24,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.3045,,,,
+SZCAV,2017-03-24,heating_valve,technician,0.7,False,MST,True,13.0,13.0,0.87,0.13,0.0,0.0,2.0,1.0,1.0,0.4,0.2,Supply Air Temperature Heating Set Point; Heating Coil Valve
+SZCAV,2017-03-24,heating_valve,technician,0.9,False,MST,True,13.0,13.0,0.52,0.48,0.0,0.0,4.0,1.0,1.0,0.8,0.4,Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-24,heating_valve,facility_manager,0.4,True,MST,True,13.0,7.0,0.33,0.67,0.0,0.0,6.0,1.0,0.0,0.8,0.5,Supply Air Temperature; Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Outdoor Air Temperature; Mixed Air Temperature; Return Air Temperature
+SZCAV,2017-03-24,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.67,0.33,,,,,,
+SZCAV,2017-03-24,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.67,0.33,,,,,,
+SZCAV,2017-03-24,heating_valve,facility_manager,0.4,True,greedy_cover,True,13.0,7.0,0.33,0.67,0.0,0.0,6.0,1.0,0.0,0.8,0.5,Supply Air Temperature; Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Outdoor Air Temperature; Mixed Air Temperature; Return Air Temperature
+SZCAV,2017-03-24,heating_valve,facility_manager,0.4,True,template_filled,True,13.0,7.0,0.33,0.67,0.0,0.0,6.0,1.0,0.0,0.8,0.5,Supply Air Temperature; Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Outdoor Air Temperature; Mixed Air Temperature; Return Air Temperature
+SZCAV,2017-03-24,heating_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,6.0,1.0,,,,
+SZCAV,2017-03-25,heating_valve,technician,0.3,False,MST,True,13.0,13.0,0.58,0.42,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-25,heating_valve,technician,0.5,True,MST,True,13.0,13.0,0.5,0.5,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-25,heating_valve,technician,0.5,True,MST_robust_g1,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-25,heating_valve,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-25,heating_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.5,0.5,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-25,heating_valve,technician,0.5,True,template_filled,True,13.0,13.0,0.51,0.49,0.0,0.0,3.0,1.0,1.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-25,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.309,,,,
+SZCAV,2017-03-25,heating_valve,technician,0.7,False,MST,True,13.0,13.0,0.39,0.61,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-25,heating_valve,technician,0.9,False,MST,True,13.0,13.0,0.15,0.85,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-25,heating_valve,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.75,0.25,,,,,,
+SZCAV,2017-03-25,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.75,0.25,,,,,,
+SZCAV,2017-03-25,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.75,0.25,,,,,,
+SZCAV,2017-03-25,heating_valve,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.75,0.25,,,,,,
+SZCAV,2017-03-25,heating_valve,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.75,0.25,,,,,,
+SZCAV,2017-03-26,heating_valve,technician,0.3,False,MST,True,13.0,13.0,0.82,0.18,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-26,heating_valve,technician,0.5,True,MST,True,13.0,13.0,0.64,0.36,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-26,heating_valve,technician,0.5,True,MST_robust_g1,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-26,heating_valve,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-26,heating_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.64,0.36,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-26,heating_valve,technician,0.5,True,template_filled,True,13.0,13.0,0.69,0.31,0.0,0.0,3.0,1.0,1.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-26,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.316,,,,
+SZCAV,2017-03-26,heating_valve,technician,0.7,False,MST,True,13.0,13.0,0.49,0.51,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-26,heating_valve,technician,0.9,False,MST,True,13.0,13.0,0.25,0.75,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-26,heating_valve,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.89,0.11,,,,,,
+SZCAV,2017-03-26,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.89,0.11,,,,,,
+SZCAV,2017-03-26,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.89,0.11,,,,,,
+SZCAV,2017-03-26,heating_valve,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.89,0.11,,,,,,
+SZCAV,2017-03-26,heating_valve,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.89,0.11,,,,,,
+SZCAV,2017-03-11,cooling_valve,technician,0.3,False,MST,True,13.0,13.0,0.6,0.4,0.0,0.0,1.0,1.0,1.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-11,cooling_valve,technician,0.5,True,MST,True,13.0,13.0,0.43,0.57,0.0,0.0,1.0,1.0,1.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-11,cooling_valve,technician,0.5,True,MST_robust_g1,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-11,cooling_valve,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-11,cooling_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.43,0.57,0.0,0.0,1.0,1.0,1.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-11,cooling_valve,technician,0.5,True,template_filled,True,13.0,13.0,0.65,0.35,0.0,0.0,3.0,1.0,1.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-11,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2985,,,,
+SZCAV,2017-03-11,cooling_valve,technician,0.7,False,MST,True,13.0,13.0,0.3,0.7,0.0,0.0,1.0,1.0,1.0,0.3,0.125,Cooling Coil Valve
+SZCAV,2017-03-11,cooling_valve,technician,0.9,False,MST,True,13.0,13.0,0.31,0.69,0.0,0.0,4.0,1.0,1.0,1.0,0.45,Supply Air Temperature Cooling Set Point; Return Air Damper; Exhaust Air Damper; Cooling Coil Valve
+SZCAV,2017-03-11,cooling_valve,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-11,cooling_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-11,cooling_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-11,cooling_valve,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-11,cooling_valve,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.85,0.15,,,,,,
+SZCAV,2017-03-12,cooling_valve,technician,0.3,False,MST,True,13.0,13.0,0.44,0.56,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-12,cooling_valve,technician,0.5,True,MST,True,13.0,13.0,0.41,0.59,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Heating Coil Valve
+SZCAV,2017-03-12,cooling_valve,technician,0.5,True,MST_robust_g1,True,13.0,13.0,0.81,0.19,0.0,0.0,5.0,1.0,1.0,1.05,0.5125,Supply Air Temperature; Outdoor Air Temperature; Return Air Temperature; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-12,cooling_valve,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-12,cooling_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.41,0.59,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Heating Coil Valve
+SZCAV,2017-03-12,cooling_valve,technician,0.5,True,template_filled,True,13.0,13.0,0.33,0.67,0.0,0.0,3.0,1.0,1.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-12,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.5445,,,,
+SZCAV,2017-03-12,cooling_valve,technician,0.7,False,MST,True,13.0,13.0,0.27,0.73,0.0,0.0,3.0,1.0,1.0,0.75,0.3375,Supply Air Temperature; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-12,cooling_valve,technician,0.9,False,MST,True,13.0,13.0,0.51,0.49,0.0,0.0,5.0,1.0,1.0,1.05,0.5125,Supply Air Temperature; Outdoor Air Temperature; Return Air Temperature; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-12,cooling_valve,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.5,0.5,,,,,,
+SZCAV,2017-03-12,cooling_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.5,0.5,,,,,,
+SZCAV,2017-03-12,cooling_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.5,0.5,,,,,,
+SZCAV,2017-03-12,cooling_valve,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.5,0.5,,,,,,
+SZCAV,2017-03-12,cooling_valve,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.5,0.5,,,,,,
+SZCAV,2017-03-15,cooling_valve,technician,0.3,False,MST,True,13.0,13.0,0.21,0.79,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+SZCAV,2017-03-15,cooling_valve,technician,0.5,True,MST,True,13.0,13.0,0.19,0.81,0.0,0.0,2.0,1.0,0.0,0.25,0.1625,Supply Air Temperature Cooling Set Point; Mixed Air Temperature
+SZCAV,2017-03-15,cooling_valve,technician,0.5,True,MST_robust_g1,True,13.0,13.0,0.54,0.46,0.0,0.0,4.0,1.0,0.0,0.8500000000000001,0.41250000000000003,Supply Air Temperature Cooling Set Point; Mixed Air Temperature; Return Air Damper; Exhaust Air Damper
+SZCAV,2017-03-15,cooling_valve,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.07,0.93,,,,,,
+SZCAV,2017-03-15,cooling_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.19,0.81,0.0,0.0,2.0,1.0,0.0,0.25,0.1625,Supply Air Temperature Cooling Set Point; Mixed Air Temperature
+SZCAV,2017-03-15,cooling_valve,technician,0.5,True,template_filled,True,13.0,13.0,0.7,0.3,0.0,0.0,5.0,1.0,1.0,0.95,0.4875,Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Mixed Air Temperature; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-15,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.525,,,,
+SZCAV,2017-03-15,cooling_valve,technician,0.7,False,MST,True,13.0,13.0,0.16,0.84,0.0,0.0,2.0,1.0,0.0,0.25,0.1625,Supply Air Temperature Cooling Set Point; Mixed Air Temperature
+SZCAV,2017-03-15,cooling_valve,technician,0.9,False,MST,True,13.0,13.0,0.13,0.87,0.0,0.0,4.0,1.0,0.0,0.8500000000000001,0.41250000000000003,Supply Air Temperature Cooling Set Point; Mixed Air Temperature; Return Air Damper; Exhaust Air Damper
+SZCAV,2017-03-15,cooling_valve,facility_manager,0.4,True,MST,True,13.0,7.0,0.1,0.9,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+SZCAV,2017-03-15,cooling_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.41,0.59,,,,,,
+SZCAV,2017-03-15,cooling_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.41,0.59,,,,,,
+SZCAV,2017-03-15,cooling_valve,facility_manager,0.4,True,greedy_cover,True,13.0,7.0,0.1,0.9,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+SZCAV,2017-03-15,cooling_valve,facility_manager,0.4,True,template_filled,True,13.0,7.0,0.24,0.76,0.0,0.0,4.0,1.0,0.0,0.55,0.3375,Supply Air Temperature; Supply Air Temperature Heating Set Point; Outdoor Air Temperature; Mixed Air Temperature
+SZCAV,2017-03-15,cooling_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.27,,,,
+SZCAV,2017-03-16,cooling_valve,technician,0.3,False,MST,True,13.0,13.0,0.74,0.26,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-16,cooling_valve,technician,0.5,True,MST,True,13.0,13.0,0.55,0.45,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-16,cooling_valve,technician,0.5,True,MST_robust_g1,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-16,cooling_valve,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-16,cooling_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.55,0.45,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-16,cooling_valve,technician,0.5,True,template_filled,True,13.0,13.0,0.56,0.44,0.0,0.0,3.0,1.0,1.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-16,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2945,,,,
+SZCAV,2017-03-16,cooling_valve,technician,0.7,False,MST,True,13.0,13.0,0.7,0.3,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Heating Coil Valve
+SZCAV,2017-03-16,cooling_valve,technician,0.9,False,MST,True,13.0,13.0,0.76,0.24,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Return Air Temperature; Heating Coil Valve
+SZCAV,2017-03-16,cooling_valve,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.37,0.63,,,,,,
+SZCAV,2017-03-16,cooling_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.37,0.63,,,,,,
+SZCAV,2017-03-16,cooling_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.37,0.63,,,,,,
+SZCAV,2017-03-16,cooling_valve,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.37,0.63,,,,,,
+SZCAV,2017-03-16,cooling_valve,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.37,0.63,,,,,,
+SZCAV,2017-03-31,cooling_valve,technician,0.3,False,MST,True,13.0,13.0,0.38,0.62,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Heating Coil Valve
+SZCAV,2017-03-31,cooling_valve,technician,0.5,True,MST,True,13.0,13.0,0.52,0.48,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Outdoor Air Temperature; Heating Coil Valve
+SZCAV,2017-03-31,cooling_valve,technician,0.5,True,MST_robust_g1,True,13.0,13.0,0.89,0.11,0.0,0.0,6.0,1.0,1.0,1.3,0.625,Supply Air Temperature; Supply Air Temperature Heating Set Point; Outdoor Air Temperature; Exhaust Air Damper; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-31,cooling_valve,technician,0.5,True,MST_robust_g2,False,13.0,13.0,0.0,0.0,0.0,1.0,,,,,,
+SZCAV,2017-03-31,cooling_valve,technician,0.5,True,greedy_cover,True,13.0,13.0,0.52,0.48,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Outdoor Air Temperature; Heating Coil Valve
+SZCAV,2017-03-31,cooling_valve,technician,0.5,True,template_filled,True,13.0,13.0,0.39,0.61,0.0,0.0,3.0,1.0,1.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-31,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.536,,,,
+SZCAV,2017-03-31,cooling_valve,technician,0.7,False,MST,True,13.0,13.0,0.23,0.77,0.0,0.0,3.0,1.0,1.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-31,cooling_valve,technician,0.9,False,MST,True,13.0,13.0,0.47,0.53,0.0,0.0,6.0,1.0,1.0,1.3,0.625,Supply Air Temperature; Supply Air Temperature Heating Set Point; Outdoor Air Temperature; Outdoor Air Damper; Cooling Coil Valve; Heating Coil Valve
+SZCAV,2017-03-31,cooling_valve,facility_manager,0.4,True,MST,False,13.0,7.0,0.0,0.0,0.56,0.44,,,,,,
+SZCAV,2017-03-31,cooling_valve,facility_manager,0.4,True,MST_robust_g1,False,13.0,7.0,0.0,0.0,0.56,0.44,,,,,,
+SZCAV,2017-03-31,cooling_valve,facility_manager,0.4,True,MST_robust_g2,False,13.0,7.0,0.0,0.0,0.56,0.44,,,,,,
+SZCAV,2017-03-31,cooling_valve,facility_manager,0.4,True,greedy_cover,False,13.0,7.0,0.0,0.0,0.56,0.44,,,,,,
+SZCAV,2017-03-31,cooling_valve,facility_manager,0.4,True,template_filled,False,13.0,7.0,0.0,0.0,0.56,0.44,,,,,,
+SZVAV,2017-09-18,oa_damper,technician,0.3,False,MST,True,12.0,12.0,0.83,0.17,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZVAV,2017-09-18,oa_damper,technician,0.5,True,MST,True,12.0,12.0,0.57,0.43,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZVAV,2017-09-18,oa_damper,technician,0.5,True,MST_robust_g1,True,12.0,12.0,0.84,0.16,0.0,0.0,2.0,0.0,0.0,0.4,0.2,Supply Air Temperature Heating Set Point; Heating Coil Valve
+SZVAV,2017-09-18,oa_damper,technician,0.5,True,MST_robust_g2,False,12.0,12.0,0.0,0.0,0.0,1.0,,,,,,
+SZVAV,2017-09-18,oa_damper,technician,0.5,True,greedy_cover,True,12.0,12.0,0.57,0.43,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZVAV,2017-09-18,oa_damper,technician,0.5,True,template_filled,True,12.0,12.0,0.65,0.35,0.0,0.0,4.0,1.0,1.0,1.0,0.45,Supply Air Temperature Heating Set Point; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-18,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.229,,,,
+SZVAV,2017-09-18,oa_damper,technician,0.7,False,MST,True,12.0,12.0,0.72,0.28,0.0,0.0,2.0,0.0,0.0,0.4,0.2,Supply Air Temperature Heating Set Point; Heating Coil Valve
+SZVAV,2017-09-18,oa_damper,technician,0.9,False,MST,True,12.0,12.0,0.54,0.46,0.0,0.0,2.0,0.0,0.0,0.4,0.2,Supply Air Temperature Heating Set Point; Heating Coil Valve
+SZVAV,2017-09-18,oa_damper,facility_manager,0.4,True,MST,True,12.0,6.0,0.73,0.27,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZVAV,2017-09-18,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,12.0,6.0,0.0,0.0,0.15,0.85,,,,,,
+SZVAV,2017-09-18,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,12.0,6.0,0.0,0.0,0.15,0.85,,,,,,
+SZVAV,2017-09-18,oa_damper,facility_manager,0.4,True,greedy_cover,True,12.0,6.0,0.73,0.27,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Heating Set Point
+SZVAV,2017-09-18,oa_damper,facility_manager,0.4,True,template_filled,True,12.0,6.0,0.76,0.24,0.0,0.0,3.0,0.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Heating Set Point; Return Air Temperature
+SZVAV,2017-09-18,oa_damper,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.1725,,,,
+SZVAV,2017-09-19,oa_damper,technician,0.3,False,MST,True,12.0,12.0,0.04,0.96,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Return Air Damper
+SZVAV,2017-09-19,oa_damper,technician,0.5,True,MST,True,12.0,12.0,0.13,0.87,0.0,0.0,2.0,1.0,0.0,0.6,0.25,Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-19,oa_damper,technician,0.5,True,MST_robust_g1,True,12.0,12.0,0.39,0.61,0.0,0.0,3.0,1.0,1.0,0.8999999999999999,0.375,Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-19,oa_damper,technician,0.5,True,MST_robust_g2,False,12.0,12.0,0.0,0.0,0.0,1.0,,,,,,
+SZVAV,2017-09-19,oa_damper,technician,0.5,True,greedy_cover,True,12.0,12.0,0.16,0.84,0.0,0.0,2.0,1.0,1.0,0.6,0.25,Outdoor Air Damper; Return Air Damper
+SZVAV,2017-09-19,oa_damper,technician,0.5,True,template_filled,True,12.0,12.0,1.0,0.0,0.0,0.0,5.0,1.0,0.0,1.1500000000000001,0.5375000000000001,Supply Air Temperature Heating Set Point; Return Air Temperature; Return Air Damper; Exhaust Air Damper; Heating Coil Valve
+SZVAV,2017-09-19,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.456,,,,
+SZVAV,2017-09-19,oa_damper,technician,0.7,False,MST,True,12.0,12.0,0.19,0.81,0.0,0.0,3.0,1.0,1.0,0.8999999999999999,0.375,Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-19,oa_damper,technician,0.9,False,MST,True,12.0,12.0,0.36,0.64,0.0,0.0,4.0,1.0,1.0,1.0,0.45,Supply Air Temperature Heating Set Point; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-19,oa_damper,facility_manager,0.4,True,MST,False,12.0,6.0,0.0,0.0,0.55,0.45,,,,,,
+SZVAV,2017-09-19,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,12.0,6.0,0.0,0.0,0.55,0.45,,,,,,
+SZVAV,2017-09-19,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,12.0,6.0,0.0,0.0,0.55,0.45,,,,,,
+SZVAV,2017-09-19,oa_damper,facility_manager,0.4,True,greedy_cover,False,12.0,6.0,0.0,0.0,0.55,0.45,,,,,,
+SZVAV,2017-09-19,oa_damper,facility_manager,0.4,True,template_filled,False,12.0,6.0,0.0,0.0,0.55,0.45,,,,,,
+SZVAV,2017-09-12,heating_valve,technician,0.3,False,MST,True,12.0,12.0,0.7,0.3,0.0,0.0,2.0,0.0,0.0,0.44999999999999996,0.2125,Return Air Temperature; Outdoor Air Damper
+SZVAV,2017-09-12,heating_valve,technician,0.5,True,MST,True,12.0,12.0,0.17,0.83,0.0,0.0,2.0,0.0,0.0,0.6,0.25,Outdoor Air Damper; Exhaust Air Damper
+SZVAV,2017-09-12,heating_valve,technician,0.5,True,MST_robust_g1,True,12.0,12.0,0.36,0.64,0.0,0.0,3.0,0.0,0.0,0.8999999999999999,0.375,Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-12,heating_valve,technician,0.5,True,MST_robust_g2,True,12.0,12.0,0.97,0.03,0.0,0.0,7.0,1.0,0.0,1.6500000000000001,0.7625,Supply Air Temperature; Outdoor Air Temperature; Return Air Temperature; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper; Cooling Coil Valve
+SZVAV,2017-09-12,heating_valve,technician,0.5,True,greedy_cover,True,12.0,12.0,0.16,0.84,0.0,0.0,2.0,0.0,0.0,0.6,0.25,Outdoor Air Damper; Return Air Damper
+SZVAV,2017-09-12,heating_valve,technician,0.5,True,template_filled,True,12.0,12.0,0.23,0.77,0.0,0.0,4.0,1.0,1.0,1.0,0.45,Supply Air Temperature Heating Set Point; Outdoor Air Damper; Exhaust Air Damper; Heating Coil Valve
+SZVAV,2017-09-12,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.574,,,,
+SZVAV,2017-09-12,heating_valve,technician,0.7,False,MST,True,12.0,12.0,0.21,0.79,0.0,0.0,3.0,0.0,0.0,0.8999999999999999,0.375,Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-12,heating_valve,technician,0.9,False,MST,True,12.0,12.0,0.13,0.87,0.0,0.0,5.0,1.0,0.0,1.2,0.55,Supply Air Temperature; Return Air Temperature; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-12,heating_valve,facility_manager,0.4,True,MST,False,12.0,6.0,0.0,0.0,0.38,0.62,,,,,,
+SZVAV,2017-09-12,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,12.0,6.0,0.0,0.0,0.38,0.62,,,,,,
+SZVAV,2017-09-12,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,12.0,6.0,0.0,0.0,0.38,0.62,,,,,,
+SZVAV,2017-09-12,heating_valve,facility_manager,0.4,True,greedy_cover,False,12.0,6.0,0.0,0.0,0.38,0.62,,,,,,
+SZVAV,2017-09-12,heating_valve,facility_manager,0.4,True,template_filled,False,12.0,6.0,0.0,0.0,0.38,0.62,,,,,,
+SZVAV,2017-09-14,heating_valve,technician,0.3,False,MST,True,12.0,12.0,0.55,0.45,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Return Air Temperature
+SZVAV,2017-09-14,heating_valve,technician,0.5,True,MST,True,12.0,12.0,0.43,0.57,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+SZVAV,2017-09-14,heating_valve,technician,0.5,True,MST_robust_g1,True,12.0,12.0,0.86,0.14,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Return Air Temperature; Cooling Coil Valve
+SZVAV,2017-09-14,heating_valve,technician,0.5,True,MST_robust_g2,True,12.0,12.0,0.86,0.14,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Return Air Temperature; Cooling Coil Valve
+SZVAV,2017-09-14,heating_valve,technician,0.5,True,greedy_cover,True,12.0,12.0,0.43,0.57,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+SZVAV,2017-09-14,heating_valve,technician,0.5,True,template_filled,True,12.0,12.0,0.94,0.06,0.0,0.0,5.0,1.0,1.0,1.35,0.5875,Return Air Temperature; Return Air Damper; Exhaust Air Damper; Cooling Coil Valve; Heating Coil Valve
+SZVAV,2017-09-14,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.573,,,,
+SZVAV,2017-09-14,heating_valve,technician,0.7,False,MST,True,12.0,12.0,0.78,0.22,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Return Air Temperature; Cooling Coil Valve
+SZVAV,2017-09-14,heating_valve,technician,0.9,False,MST,True,12.0,12.0,0.56,0.44,0.0,0.0,5.0,1.0,0.0,0.8,0.45,Supply Air Temperature; Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Return Air Temperature; Cooling Coil Valve
+SZVAV,2017-09-14,heating_valve,facility_manager,0.4,True,MST,True,12.0,6.0,0.69,0.31,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+SZVAV,2017-09-14,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,12.0,6.0,0.0,0.0,0.08,0.92,,,,,,
+SZVAV,2017-09-14,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,12.0,6.0,0.0,0.0,0.08,0.92,,,,,,
+SZVAV,2017-09-14,heating_valve,facility_manager,0.4,True,greedy_cover,True,12.0,6.0,0.69,0.31,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+SZVAV,2017-09-14,heating_valve,facility_manager,0.4,True,template_filled,True,12.0,6.0,0.81,0.19,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Heating Set Point; Return Air Temperature
+SZVAV,2017-09-14,heating_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,2.0,0.603,,,,
+SZVAV,2017-09-15,heating_valve,technician,0.3,False,MST,True,12.0,12.0,0.59,0.41,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Return Air Temperature
+SZVAV,2017-09-15,heating_valve,technician,0.5,True,MST,True,12.0,12.0,0.42,0.58,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+SZVAV,2017-09-15,heating_valve,technician,0.5,True,MST_robust_g1,True,12.0,12.0,0.83,0.17,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Return Air Temperature; Cooling Coil Valve
+SZVAV,2017-09-15,heating_valve,technician,0.5,True,MST_robust_g2,True,12.0,12.0,0.99,0.01,0.0,0.0,8.0,1.0,1.0,1.5499999999999998,0.7875000000000001,Supply Air Temperature; Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Mixed Air Temperature; Return Air Temperature; Supply Air Fan Speed; Cooling Coil Valve; Heating Coil Valve
+SZVAV,2017-09-15,heating_valve,technician,0.5,True,greedy_cover,True,12.0,12.0,0.42,0.58,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+SZVAV,2017-09-15,heating_valve,technician,0.5,True,template_filled,True,12.0,12.0,0.91,0.09,0.0,0.0,5.0,1.0,1.0,1.35,0.5875,Return Air Temperature; Return Air Damper; Exhaust Air Damper; Cooling Coil Valve; Heating Coil Valve
+SZVAV,2017-09-15,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.5625,,,,
+SZVAV,2017-09-15,heating_valve,technician,0.7,False,MST,True,12.0,12.0,0.47,0.53,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Return Air Temperature; Cooling Coil Valve
+SZVAV,2017-09-15,heating_valve,technician,0.9,False,MST,True,12.0,12.0,0.54,0.46,0.0,0.0,5.0,1.0,0.0,0.8,0.45,Supply Air Temperature; Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Return Air Temperature; Cooling Coil Valve
+SZVAV,2017-09-15,heating_valve,facility_manager,0.4,True,MST,True,12.0,6.0,0.64,0.36,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+SZVAV,2017-09-15,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,12.0,6.0,0.0,0.0,0.06,0.94,,,,,,
+SZVAV,2017-09-15,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,12.0,6.0,0.0,0.0,0.06,0.94,,,,,,
+SZVAV,2017-09-15,heating_valve,facility_manager,0.4,True,greedy_cover,True,12.0,6.0,0.67,0.33,0.0,0.0,3.0,0.0,0.0,0.35,0.2375,Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Return Air Temperature
+SZVAV,2017-09-15,heating_valve,facility_manager,0.4,True,template_filled,True,12.0,6.0,0.78,0.22,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Heating Set Point; Return Air Temperature
+SZVAV,2017-09-15,heating_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,2.0,0.604,,,,
+SZVAV,2017-09-11,cooling_valve,technician,0.3,False,MST,True,12.0,12.0,0.59,0.41,0.0,0.0,2.0,0.0,0.0,0.4,0.2,Supply Air Temperature Heating Set Point; Outdoor Air Damper
+SZVAV,2017-09-11,cooling_valve,technician,0.5,True,MST,True,12.0,12.0,0.65,0.35,0.0,0.0,3.0,0.0,0.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Outdoor Air Damper; Return Air Damper
+SZVAV,2017-09-11,cooling_valve,technician,0.5,True,MST_robust_g1,True,12.0,12.0,0.77,0.23,0.0,0.0,3.0,0.0,0.0,0.8999999999999999,0.375,Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-11,cooling_valve,technician,0.5,True,MST_robust_g2,True,12.0,12.0,0.98,0.02,0.0,0.0,4.0,0.0,0.0,1.0,0.45,Supply Air Temperature Heating Set Point; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-11,cooling_valve,technician,0.5,True,greedy_cover,True,12.0,12.0,0.64,0.36,0.0,0.0,3.0,0.0,0.0,0.7,0.32499999999999996,Supply Air Temperature Heating Set Point; Outdoor Air Damper; Exhaust Air Damper
+SZVAV,2017-09-11,cooling_valve,technician,0.5,True,template_filled,True,12.0,12.0,0.51,0.49,0.0,0.0,4.0,1.0,0.0,1.05,0.4625,Return Air Temperature; Outdoor Air Damper; Exhaust Air Damper; Heating Coil Valve
+SZVAV,2017-09-11,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,3.0,0.7645,,,,
+SZVAV,2017-09-11,cooling_valve,technician,0.7,False,MST,True,12.0,12.0,0.59,0.41,0.0,0.0,4.0,0.0,0.0,1.0,0.45,Supply Air Temperature Heating Set Point; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper
+SZVAV,2017-09-11,cooling_valve,technician,0.9,False,MST,True,12.0,12.0,0.73,0.27,0.0,0.0,6.0,1.0,0.0,1.4500000000000002,0.6625000000000001,Supply Air Temperature Heating Set Point; Mixed Air Temperature; Outdoor Air Damper; Return Air Damper; Exhaust Air Damper; Heating Coil Valve
+SZVAV,2017-09-11,cooling_valve,facility_manager,0.4,True,MST,False,12.0,6.0,0.0,0.0,0.84,0.16,,,,,,
+SZVAV,2017-09-11,cooling_valve,facility_manager,0.4,True,MST_robust_g1,False,12.0,6.0,0.0,0.0,0.84,0.16,,,,,,
+SZVAV,2017-09-11,cooling_valve,facility_manager,0.4,True,MST_robust_g2,False,12.0,6.0,0.0,0.0,0.84,0.16,,,,,,
+SZVAV,2017-09-11,cooling_valve,facility_manager,0.4,True,greedy_cover,False,12.0,6.0,0.0,0.0,0.84,0.16,,,,,,
+SZVAV,2017-09-11,cooling_valve,facility_manager,0.4,True,template_filled,False,12.0,6.0,0.0,0.0,0.84,0.16,,,,,,
+SZVAV,2017-09-22,cooling_valve,technician,0.3,False,MST,True,12.0,12.0,0.82,0.18,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Heating Coil Valve
+SZVAV,2017-09-22,cooling_valve,technician,0.5,True,MST,True,12.0,12.0,0.84,0.16,0.0,0.0,2.0,1.0,0.0,0.6,0.25,Outdoor Air Damper; Heating Coil Valve
+SZVAV,2017-09-22,cooling_valve,technician,0.5,True,MST_robust_g1,True,12.0,12.0,1.0,0.0,0.0,0.0,3.0,1.0,0.0,0.8999999999999999,0.375,Return Air Damper; Exhaust Air Damper; Heating Coil Valve
+SZVAV,2017-09-22,cooling_valve,technician,0.5,True,MST_robust_g2,True,12.0,12.0,1.0,0.0,0.0,0.0,4.0,1.0,0.0,1.2,0.5,Outdoor Air Damper; Return Air Damper; Exhaust Air Damper; Heating Coil Valve
+SZVAV,2017-09-22,cooling_valve,technician,0.5,True,greedy_cover,True,12.0,12.0,0.58,0.42,0.0,0.0,3.0,1.0,0.0,0.5,0.275,Supply Air Temperature Heating Set Point; Supply Air Temperature Cooling Set Point; Heating Coil Valve
+SZVAV,2017-09-22,cooling_valve,technician,0.5,True,template_filled,True,12.0,12.0,1.0,0.0,0.0,0.0,4.0,1.0,0.0,1.05,0.4625,Return Air Temperature; Return Air Damper; Exhaust Air Damper; Heating Coil Valve
+SZVAV,2017-09-22,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.592,,,,
+SZVAV,2017-09-22,cooling_valve,technician,0.7,False,MST,True,12.0,12.0,0.82,0.18,0.0,0.0,3.0,1.0,0.0,0.8999999999999999,0.375,Return Air Damper; Exhaust Air Damper; Heating Coil Valve
+SZVAV,2017-09-22,cooling_valve,technician,0.9,False,MST,True,12.0,12.0,0.61,0.39,0.0,0.0,4.0,1.0,0.0,1.2,0.5,Outdoor Air Damper; Return Air Damper; Exhaust Air Damper; Heating Coil Valve
+SZVAV,2017-09-22,cooling_valve,facility_manager,0.4,True,MST,False,12.0,6.0,0.0,0.0,1.0,0.0,,,,,,
+SZVAV,2017-09-22,cooling_valve,facility_manager,0.4,True,MST_robust_g1,False,12.0,6.0,0.0,0.0,1.0,0.0,,,,,,
+SZVAV,2017-09-22,cooling_valve,facility_manager,0.4,True,MST_robust_g2,False,12.0,6.0,0.0,0.0,1.0,0.0,,,,,,
+SZVAV,2017-09-22,cooling_valve,facility_manager,0.4,True,greedy_cover,False,12.0,6.0,0.0,0.0,1.0,0.0,,,,,,
+SZVAV,2017-09-22,cooling_valve,facility_manager,0.4,True,template_filled,False,12.0,6.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-2-1,2007-08-28,heating_valve,technician,0.3,False,MST,True,16.0,16.0,0.41,0.59,0.0,0.0,1.0,0.0,0.0,0.2,0.1,Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,technician,0.5,True,MST,True,16.0,16.0,0.53,0.47,0.0,0.0,2.0,1.0,0.0,0.35,0.1875,Supply Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.98,0.02,0.0,0.0,3.0,1.0,0.0,0.6499999999999999,0.3125,Supply Air Temperature; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,technician,0.5,True,MST_robust_g2,True,16.0,16.0,0.99,0.01,0.0,0.0,5.0,1.0,0.0,1.25,0.5625,Supply Air Temperature; Supply Air Fan Speed; Return Air Fan Speed; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.53,0.47,0.0,0.0,2.0,1.0,0.0,0.35,0.1875,Supply Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.98,0.02,0.0,0.0,3.0,1.0,0.0,0.6499999999999999,0.3125,Supply Air Temperature; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.445,,,,
+MZVAV-2-1,2007-08-28,heating_valve,technician,0.7,False,MST,True,16.0,16.0,0.75,0.25,0.0,0.0,3.0,1.0,0.0,0.6499999999999999,0.3125,Supply Air Temperature; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,technician,0.9,False,MST,True,16.0,16.0,0.4,0.6,0.0,0.0,5.0,1.0,0.0,1.25,0.5625,Supply Air Temperature; Supply Air Fan Speed; Return Air Fan Speed; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.87,0.13,0.0,0.0,2.0,1.0,0.0,0.35,0.1875,Supply Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,16.0,9.0,0.0,0.0,0.03,0.97,,,,,,
+MZVAV-2-1,2007-08-28,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.03,0.97,,,,,,
+MZVAV-2-1,2007-08-28,heating_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.87,0.13,0.0,0.0,2.0,1.0,0.0,0.35,0.1875,Supply Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.93,0.07,0.0,0.0,3.0,1.0,0.0,0.5,0.275,Supply Air Temperature; Mixed Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-28,heating_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,2.0,0.416,,,,
+MZVAV-2-1,2007-08-29,heating_valve,technician,0.3,False,MST,True,16.0,16.0,0.97,0.03,0.0,0.0,1.0,0.0,0.0,0.2,0.1,Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,technician,0.5,True,MST,True,16.0,16.0,0.53,0.47,0.0,0.0,1.0,0.0,0.0,0.2,0.1,Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.89,0.11,0.0,0.0,2.0,1.0,0.0,0.5,0.225,Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,technician,0.5,True,MST_robust_g2,True,16.0,16.0,1.0,0.0,0.0,0.0,3.0,1.0,0.0,0.6499999999999999,0.3125,Supply Air Temperature; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.53,0.47,0.0,0.0,1.0,0.0,0.0,0.2,0.1,Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,technician,0.5,True,template_filled,True,16.0,16.0,1.0,0.0,0.0,0.0,3.0,1.0,0.0,0.6499999999999999,0.3125,Supply Air Temperature; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.241,,,,
+MZVAV-2-1,2007-08-29,heating_valve,technician,0.7,False,MST,True,16.0,16.0,0.61,0.39,0.0,0.0,2.0,1.0,0.0,0.5,0.225,Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,technician,0.9,False,MST,True,16.0,16.0,0.4,0.6,0.0,0.0,3.0,1.0,0.0,0.6499999999999999,0.3125,Supply Air Temperature; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.85,0.15,0.0,0.0,1.0,0.0,0.0,0.2,0.1,Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,facility_manager,0.4,True,MST_robust_g1,True,16.0,9.0,0.96,0.04,0.0,0.0,2.0,1.0,0.0,0.35,0.1875,Supply Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,facility_manager,0.4,True,MST_robust_g2,True,16.0,9.0,0.95,0.05,0.0,0.0,2.0,1.0,0.0,0.35,0.1875,Mixed Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.85,0.15,0.0,0.0,1.0,0.0,0.0,0.2,0.1,Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.96,0.04,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Return Air Fan Status; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-29,heating_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.22,,,,
+MZVAV-2-1,2007-08-30,heating_valve,technician,0.3,False,MST,True,16.0,16.0,0.6,0.4,0.0,0.0,1.0,0.0,0.0,0.2,0.1,Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-30,heating_valve,technician,0.5,True,MST,True,16.0,16.0,0.23,0.77,0.0,0.0,2.0,1.0,0.0,0.35,0.1875,Return Air Fan Status; Cooling Coil Valve
+MZVAV-2-1,2007-08-30,heating_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.83,0.17,0.0,0.0,2.0,1.0,0.0,0.5,0.225,Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-30,heating_valve,technician,0.5,True,MST_robust_g2,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-1,2007-08-30,heating_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.83,0.17,0.0,0.0,2.0,1.0,0.0,0.5,0.225,Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-30,heating_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.87,0.13,0.0,0.0,3.0,1.0,0.0,0.6499999999999999,0.3125,Supply Air Temperature; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-30,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.4465,,,,
+MZVAV-2-1,2007-08-30,heating_valve,technician,0.7,False,MST,True,16.0,16.0,0.58,0.42,0.0,0.0,2.0,1.0,0.0,0.5,0.225,Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-30,heating_valve,technician,0.9,False,MST,True,16.0,16.0,0.21,0.79,0.0,0.0,3.0,1.0,0.0,0.55,0.2875,Return Air Fan Status; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-30,heating_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.24,0.76,0.0,0.0,1.0,0.0,0.0,0.2,0.1,Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-30,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,16.0,9.0,0.0,0.0,0.36,0.64,,,,,,
+MZVAV-2-1,2007-08-30,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.36,0.64,,,,,,
+MZVAV-2-1,2007-08-30,heating_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.24,0.76,0.0,0.0,1.0,0.0,0.0,0.2,0.1,Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-30,heating_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.51,0.49,0.0,0.0,3.0,1.0,0.0,0.5,0.275,Supply Air Temperature; Mixed Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-1,2007-08-30,heating_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2255,,,,
+MZVAV-2-2,2008-02-12,oa_damper,technician,0.3,False,MST,True,16.0,16.0,0.58,0.42,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-02-12,oa_damper,technician,0.5,True,MST,True,16.0,16.0,0.57,0.43,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-02-12,oa_damper,technician,0.5,True,MST_robust_g1,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2008-02-12,oa_damper,technician,0.5,True,MST_robust_g2,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2008-02-12,oa_damper,technician,0.5,True,greedy_cover,True,16.0,16.0,0.57,0.43,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-02-12,oa_damper,technician,0.5,True,template_filled,True,16.0,16.0,0.58,0.42,0.0,0.0,3.0,0.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2008-02-12,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.182,,,,
+MZVAV-2-2,2008-02-12,oa_damper,technician,0.7,False,MST,True,16.0,16.0,0.52,0.48,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-02-12,oa_damper,technician,0.9,False,MST,True,16.0,16.0,0.21,0.79,0.0,0.0,2.0,0.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2008-02-12,oa_damper,facility_manager,0.4,True,MST,True,16.0,9.0,0.58,0.42,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-02-12,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,16.0,9.0,0.0,0.0,0.1,0.9,,,,,,
+MZVAV-2-2,2008-02-12,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.1,0.9,,,,,,
+MZVAV-2-2,2008-02-12,oa_damper,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.58,0.42,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-02-12,oa_damper,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.6,0.4,0.0,0.0,3.0,0.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2008-02-12,oa_damper,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.1115,,,,
+MZVAV-2-2,2008-05-07,oa_damper,technician,0.3,False,MST,True,16.0,16.0,0.66,0.34,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Return Air Temperature
+MZVAV-2-2,2008-05-07,oa_damper,technician,0.5,True,MST,True,16.0,16.0,0.44,0.56,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Return Air Temperature
+MZVAV-2-2,2008-05-07,oa_damper,technician,0.5,True,MST_robust_g1,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2008-05-07,oa_damper,technician,0.5,True,MST_robust_g2,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2008-05-07,oa_damper,technician,0.5,True,greedy_cover,True,16.0,16.0,0.44,0.56,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Return Air Temperature
+MZVAV-2-2,2008-05-07,oa_damper,technician,0.5,True,template_filled,True,16.0,16.0,0.6,0.4,0.0,0.0,3.0,0.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2008-05-07,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.1825,,,,
+MZVAV-2-2,2008-05-07,oa_damper,technician,0.7,False,MST,True,16.0,16.0,0.34,0.66,0.0,0.0,2.0,0.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2008-05-07,oa_damper,technician,0.9,False,MST,True,16.0,16.0,0.56,0.44,0.0,0.0,6.0,1.0,0.0,1.0999999999999999,0.575,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature; Return Air Temperature; Exhaust Air Damper; Supply Air Duct Static Pressure
+MZVAV-2-2,2008-05-07,oa_damper,facility_manager,0.4,True,MST,True,16.0,9.0,0.6,0.4,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Return Air Temperature
+MZVAV-2-2,2008-05-07,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,16.0,9.0,0.0,0.0,0.12,0.88,,,,,,
+MZVAV-2-2,2008-05-07,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.12,0.88,,,,,,
+MZVAV-2-2,2008-05-07,oa_damper,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.6,0.4,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Return Air Temperature
+MZVAV-2-2,2008-05-07,oa_damper,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.62,0.38,0.0,0.0,3.0,0.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2008-05-07,oa_damper,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.1005,,,,
+MZVAV-2-2,2008-05-08,oa_damper,technician,0.3,False,MST,True,16.0,16.0,0.42,0.58,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Mixed Air Temperature
+MZVAV-2-2,2008-05-08,oa_damper,technician,0.5,True,MST,True,16.0,16.0,0.4,0.6,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Mixed Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2008-05-08,oa_damper,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.73,0.27,0.0,0.0,5.0,1.0,0.0,0.95,0.4875,Supply Air Temperature; Mixed Air Temperature; Return Air Temperature; Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2008-05-08,oa_damper,technician,0.5,True,MST_robust_g2,True,16.0,16.0,0.84,0.16,0.0,0.0,8.0,1.0,1.0,1.7000000000000002,0.825,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature; Return Air Temperature; Supply Air Fan Speed; Return Air Fan Speed; Outdoor Air Damper; Supply Air Duct Static Pressure
+MZVAV-2-2,2008-05-08,oa_damper,technician,0.5,True,greedy_cover,True,16.0,16.0,0.4,0.6,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Mixed Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2008-05-08,oa_damper,technician,0.5,True,template_filled,True,16.0,16.0,0.48,0.52,0.0,0.0,5.0,1.0,0.0,0.8500000000000001,0.4625,Supply Air Temperature; Supply Air Temperature Set Point; Mixed Air Temperature; Return Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2008-05-08,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,3.0,0.4825,,,,
+MZVAV-2-2,2008-05-08,oa_damper,technician,0.7,False,MST,True,16.0,16.0,0.36,0.64,0.0,0.0,5.0,1.0,0.0,0.8999999999999999,0.475,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature; Return Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2008-05-08,oa_damper,technician,0.9,False,MST,True,16.0,16.0,0.52,0.48,0.0,0.0,8.0,1.0,0.0,1.7000000000000002,0.825,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature; Return Air Temperature; Supply Air Fan Speed; Return Air Fan Speed; Return Air Damper; Supply Air Duct Static Pressure
+MZVAV-2-2,2008-05-08,oa_damper,facility_manager,0.4,True,MST,True,16.0,9.0,0.4,0.6,0.0,0.0,3.0,1.0,0.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Mixed Air Temperature; Return Air Temperature
+MZVAV-2-2,2008-05-08,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,16.0,9.0,0.0,0.0,0.24,0.76,,,,,,
+MZVAV-2-2,2008-05-08,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.24,0.76,,,,,,
+MZVAV-2-2,2008-05-08,oa_damper,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.39,0.61,0.0,0.0,3.0,1.0,0.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-2-2,2008-05-08,oa_damper,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.43,0.57,0.0,0.0,4.0,1.0,0.0,0.55,0.3375,Supply Air Temperature; Supply Air Temperature Set Point; Mixed Air Temperature; Return Air Temperature
+MZVAV-2-2,2008-05-08,oa_damper,facility_manager,0.4,True,random_same_size,True,,,,,,,3.0,0.3265,,,,
+MZVAV-2-2,2007-09-05,oa_damper,technician,0.3,False,MST,True,16.0,16.0,0.53,0.47,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-09-05,oa_damper,technician,0.5,True,MST,True,16.0,16.0,0.45,0.55,0.0,0.0,2.0,0.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-09-05,oa_damper,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.6,0.4,0.0,0.0,4.0,0.0,0.0,0.8999999999999999,0.425,Supply Air Temperature; Return Air Temperature; Return Air Fan Speed; Cooling Coil Valve
+MZVAV-2-2,2007-09-05,oa_damper,technician,0.5,True,MST_robust_g2,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2007-09-05,oa_damper,technician,0.5,True,greedy_cover,True,16.0,16.0,0.45,0.55,0.0,0.0,2.0,0.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-09-05,oa_damper,technician,0.5,True,template_filled,True,16.0,16.0,0.55,0.45,0.0,0.0,4.0,0.0,0.0,0.7,0.375,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-09-05,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.361,,,,
+MZVAV-2-2,2007-09-05,oa_damper,technician,0.7,False,MST,True,16.0,16.0,0.51,0.49,0.0,0.0,3.0,0.0,0.0,0.75,0.3375,Supply Air Temperature; Return Air Fan Speed; Cooling Coil Valve
+MZVAV-2-2,2007-09-05,oa_damper,technician,0.9,False,MST,True,16.0,16.0,0.97,0.03,0.0,0.0,5.0,0.0,0.0,1.0999999999999999,0.5249999999999999,Supply Air Temperature; Return Air Temperature; Return Air Fan Speed; Cooling Coil Valve; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-09-05,oa_damper,facility_manager,0.4,True,MST,True,16.0,9.0,0.49,0.51,0.0,0.0,2.0,0.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2007-09-05,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,16.0,9.0,0.0,0.0,0.04,0.96,,,,,,
+MZVAV-2-2,2007-09-05,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.04,0.96,,,,,,
+MZVAV-2-2,2007-09-05,oa_damper,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.49,0.51,0.0,0.0,2.0,0.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2007-09-05,oa_damper,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.49,0.51,0.0,0.0,3.0,0.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2007-09-05,oa_damper,facility_manager,0.4,True,random_same_size,True,,,,,,,2.0,0.22,,,,
+MZVAV-2-2,2007-09-06,oa_damper,technician,0.3,False,MST,True,16.0,16.0,0.11,0.89,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Return Air Fan Speed
+MZVAV-2-2,2007-09-06,oa_damper,technician,0.5,True,MST,True,16.0,16.0,0.39,0.61,0.0,0.0,2.0,0.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-09-06,oa_damper,technician,0.5,True,MST_robust_g1,True,16.0,16.0,1.0,0.0,0.0,0.0,4.0,0.0,0.0,0.8,0.4,Supply Air Temperature; Return Air Temperature; Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-09-06,oa_damper,technician,0.5,True,MST_robust_g2,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2007-09-06,oa_damper,technician,0.5,True,greedy_cover,True,16.0,16.0,0.39,0.61,0.0,0.0,2.0,0.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-09-06,oa_damper,technician,0.5,True,template_filled,True,16.0,16.0,0.47,0.53,0.0,0.0,4.0,0.0,0.0,0.7,0.375,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-09-06,oa_damper,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.332,,,,
+MZVAV-2-2,2007-09-06,oa_damper,technician,0.7,False,MST,True,16.0,16.0,0.96,0.04,0.0,0.0,3.0,0.0,0.0,0.6499999999999999,0.3125,Supply Air Temperature; Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-09-06,oa_damper,technician,0.9,False,MST,True,16.0,16.0,0.96,0.04,0.0,0.0,4.0,0.0,0.0,0.8,0.4,Supply Air Temperature; Return Air Temperature; Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-09-06,oa_damper,facility_manager,0.4,True,MST,True,16.0,9.0,0.98,0.02,0.0,0.0,2.0,0.0,0.0,0.35,0.1875,Supply Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-09-06,oa_damper,facility_manager,0.4,True,MST_robust_g1,False,16.0,9.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2007-09-06,oa_damper,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2007-09-06,oa_damper,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.98,0.02,0.0,0.0,2.0,0.0,0.0,0.35,0.1875,Supply Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-09-06,oa_damper,facility_manager,0.4,True,template_filled,True,16.0,9.0,1.0,0.0,0.0,0.0,4.0,0.0,0.0,0.6000000000000001,0.35000000000000003,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-09-06,oa_damper,facility_manager,0.4,True,random_same_size,True,,,,,,,2.0,0.2415,,,,
+MZVAV-2-2,2007-08-28,heating_valve,technician,0.3,False,MST,True,16.0,16.0,0.4,0.6,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2007-08-28,heating_valve,technician,0.5,True,MST,True,16.0,16.0,0.52,0.48,0.0,0.0,2.0,0.0,0.0,0.5,0.225,Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-28,heating_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.83,0.17,0.0,0.0,4.0,1.0,0.0,0.8,0.4,Supply Air Temperature; Outdoor Air Temperature; Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-28,heating_valve,technician,0.5,True,MST_robust_g2,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2007-08-28,heating_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.67,0.33,0.0,0.0,3.0,1.0,0.0,0.5,0.275,Supply Air Temperature; Outdoor Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-28,heating_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.76,0.24,0.0,0.0,4.0,1.0,0.0,0.6000000000000001,0.35000000000000003,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-28,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.425,,,,
+MZVAV-2-2,2007-08-28,heating_valve,technician,0.7,False,MST,True,16.0,16.0,0.52,0.48,0.0,0.0,3.0,1.0,0.0,0.6499999999999999,0.3125,Supply Air Temperature; Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-28,heating_valve,technician,0.9,False,MST,True,16.0,16.0,0.48,0.52,0.0,0.0,5.0,1.0,0.0,0.95,0.4875,Supply Air Temperature; Outdoor Air Temperature; Return Air Temperature; Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-28,heating_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.66,0.34,0.0,0.0,2.0,1.0,0.0,0.35,0.1875,Supply Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-28,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,16.0,9.0,0.0,0.0,0.04,0.96,,,,,,
+MZVAV-2-2,2007-08-28,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.04,0.96,,,,,,
+MZVAV-2-2,2007-08-28,heating_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.66,0.34,0.0,0.0,2.0,1.0,0.0,0.35,0.1875,Supply Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-28,heating_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.87,0.13,0.0,0.0,4.0,1.0,0.0,0.6000000000000001,0.35000000000000003,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-28,heating_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,2.0,0.426,,,,
+MZVAV-2-2,2007-08-29,heating_valve,technician,0.3,False,MST,True,16.0,16.0,0.97,0.03,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,technician,0.5,True,MST,True,16.0,16.0,0.93,0.07,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.93,0.07,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,technician,0.5,True,MST_robust_g2,True,16.0,16.0,0.93,0.07,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.93,0.07,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.98,0.02,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2485,,,,
+MZVAV-2-2,2007-08-29,heating_valve,technician,0.7,False,MST,True,16.0,16.0,0.85,0.15,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,technician,0.9,False,MST,True,16.0,16.0,0.62,0.38,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Return Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-08-29,heating_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.95,0.05,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,facility_manager,0.4,True,MST_robust_g1,True,16.0,9.0,0.95,0.05,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,facility_manager,0.4,True,MST_robust_g2,True,16.0,9.0,0.95,0.05,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.95,0.05,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.98,0.02,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2007-08-29,heating_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.217,,,,
+MZVAV-2-2,2007-08-30,heating_valve,technician,0.3,False,MST,True,16.0,16.0,0.14,0.86,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Return Air Fan Speed
+MZVAV-2-2,2007-08-30,heating_valve,technician,0.5,True,MST,True,16.0,16.0,0.19,0.81,0.0,0.0,2.0,0.0,0.0,0.44999999999999996,0.2125,Return Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-08-30,heating_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.92,0.08,0.0,0.0,4.0,1.0,0.0,0.8,0.4,Supply Air Temperature; Return Air Temperature; Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-30,heating_valve,technician,0.5,True,MST_robust_g2,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2007-08-30,heating_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.14,0.86,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-08-30,heating_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.46,0.54,0.0,0.0,4.0,1.0,0.0,0.7,0.375,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-08-30,heating_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.4815,,,,
+MZVAV-2-2,2007-08-30,heating_valve,technician,0.7,False,MST,True,16.0,16.0,0.18,0.82,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Return Air Temperature; Return Air Fan Speed
+MZVAV-2-2,2007-08-30,heating_valve,technician,0.9,False,MST,True,16.0,16.0,0.7,0.3,0.0,0.0,4.0,1.0,0.0,0.8,0.4,Supply Air Temperature; Return Air Temperature; Return Air Fan Speed; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-30,heating_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.8,0.2,0.0,0.0,2.0,0.0,0.0,0.35,0.1875,Return Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-30,heating_valve,facility_manager,0.4,True,MST_robust_g1,False,16.0,9.0,0.0,0.0,0.06,0.94,,,,,,
+MZVAV-2-2,2007-08-30,heating_valve,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.06,0.94,,,,,,
+MZVAV-2-2,2007-08-30,heating_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.8,0.2,0.0,0.0,2.0,0.0,0.0,0.35,0.1875,Return Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-30,heating_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.92,0.08,0.0,0.0,4.0,1.0,0.0,0.6000000000000001,0.35000000000000003,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature; Supply Air Duct Static Pressure
+MZVAV-2-2,2007-08-30,heating_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,2.0,0.3995,,,,
+MZVAV-2-2,2008-05-06,cooling_valve,technician,0.3,False,MST,True,16.0,16.0,0.84,0.16,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,technician,0.5,True,MST,True,16.0,16.0,0.53,0.47,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.93,0.07,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,technician,0.5,True,MST_robust_g2,False,16.0,16.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-2-2,2008-05-06,cooling_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.53,0.47,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.93,0.07,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2525,,,,
+MZVAV-2-2,2008-05-06,cooling_valve,technician,0.7,False,MST,True,16.0,16.0,0.9,0.1,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,technician,0.9,False,MST,True,16.0,16.0,0.68,0.32,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.74,0.26,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,facility_manager,0.4,True,MST_robust_g1,True,16.0,9.0,0.94,0.06,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,facility_manager,0.4,True,MST_robust_g2,False,16.0,9.0,0.0,0.0,0.06,0.94,,,,,,
+MZVAV-2-2,2008-05-06,cooling_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.74,0.26,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.94,0.06,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2008-05-06,cooling_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2175,,,,
+MZVAV-2-2,2007-08-31,cooling_valve,technician,0.3,False,MST,True,16.0,16.0,0.98,0.02,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-08-31,cooling_valve,technician,0.5,True,MST,True,16.0,16.0,0.52,0.48,0.0,0.0,2.0,1.0,0.0,0.25,0.1625,Supply Air Temperature; Supply Air Temperature Set Point
+MZVAV-2-2,2007-08-31,cooling_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2007-08-31,cooling_valve,technician,0.5,True,MST_robust_g2,True,16.0,16.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2007-08-31,cooling_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.52,0.48,0.0,0.0,2.0,1.0,0.0,0.25,0.1625,Supply Air Temperature; Supply Air Temperature Set Point
+MZVAV-2-2,2007-08-31,cooling_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.53,0.47,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2007-08-31,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.461,,,,
+MZVAV-2-2,2007-08-31,cooling_valve,technician,0.7,False,MST,True,16.0,16.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2007-08-31,cooling_valve,technician,0.9,False,MST,True,16.0,16.0,0.88,0.12,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2007-08-31,cooling_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.94,0.06,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-08-31,cooling_valve,facility_manager,0.4,True,MST_robust_g1,True,16.0,9.0,0.94,0.06,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-08-31,cooling_valve,facility_manager,0.4,True,MST_robust_g2,True,16.0,9.0,0.94,0.06,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-08-31,cooling_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.94,0.06,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-08-31,cooling_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.96,0.04,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2007-08-31,cooling_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.217,,,,
+MZVAV-2-2,2008-05-15,cooling_valve,technician,0.3,False,MST,True,16.0,16.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-05-15,cooling_valve,technician,0.5,True,MST,True,16.0,16.0,0.53,0.47,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-05-15,cooling_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2008-05-15,cooling_valve,technician,0.5,True,MST_robust_g2,True,16.0,16.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2008-05-15,cooling_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.53,0.47,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-05-15,cooling_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.85,0.15,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2008-05-15,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2355,,,,
+MZVAV-2-2,2008-05-15,cooling_valve,technician,0.7,False,MST,True,16.0,16.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2008-05-15,cooling_valve,technician,0.9,False,MST,True,16.0,16.0,0.95,0.05,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2008-05-15,cooling_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.97,0.03,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-05-15,cooling_valve,facility_manager,0.4,True,MST_robust_g1,True,16.0,9.0,0.97,0.03,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-05-15,cooling_valve,facility_manager,0.4,True,MST_robust_g2,True,16.0,9.0,0.97,0.03,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-05-15,cooling_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.97,0.03,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2008-05-15,cooling_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.99,0.01,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2008-05-15,cooling_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.213,,,,
+MZVAV-2-2,2007-09-01,cooling_valve,technician,0.3,False,MST,True,16.0,16.0,0.94,0.06,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,technician,0.5,True,MST,True,16.0,16.0,0.57,0.43,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.99,0.01,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,technician,0.5,True,MST_robust_g2,True,16.0,16.0,0.99,0.01,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.57,0.43,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.99,0.01,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.234,,,,
+MZVAV-2-2,2007-09-01,cooling_valve,technician,0.7,False,MST,True,16.0,16.0,0.97,0.03,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,technician,0.9,False,MST,True,16.0,16.0,0.88,0.12,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.88,0.12,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,facility_manager,0.4,True,MST_robust_g1,True,16.0,9.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,facility_manager,0.4,True,MST_robust_g2,True,16.0,9.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Return Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.88,0.12,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,1.0,0.0,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2007-09-01,cooling_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2275,,,,
+MZVAV-2-2,2007-09-02,cooling_valve,technician,0.3,False,MST,True,16.0,16.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-09-02,cooling_valve,technician,0.5,True,MST,True,16.0,16.0,0.85,0.15,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-09-02,cooling_valve,technician,0.5,True,MST_robust_g1,True,16.0,16.0,0.99,0.01,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2007-09-02,cooling_valve,technician,0.5,True,MST_robust_g2,True,16.0,16.0,0.99,0.01,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2007-09-02,cooling_valve,technician,0.5,True,greedy_cover,True,16.0,16.0,0.85,0.15,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-09-02,cooling_valve,technician,0.5,True,template_filled,True,16.0,16.0,0.88,0.12,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2007-09-02,cooling_valve,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.253,,,,
+MZVAV-2-2,2007-09-02,cooling_valve,technician,0.7,False,MST,True,16.0,16.0,0.99,0.01,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2007-09-02,cooling_valve,technician,0.9,False,MST,True,16.0,16.0,0.75,0.25,0.0,0.0,2.0,1.0,0.0,0.4,0.2,Supply Air Temperature Set Point; Heating Coil Valve
+MZVAV-2-2,2007-09-02,cooling_valve,facility_manager,0.4,True,MST,True,16.0,9.0,0.98,0.02,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-09-02,cooling_valve,facility_manager,0.4,True,MST_robust_g1,True,16.0,9.0,0.98,0.02,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-09-02,cooling_valve,facility_manager,0.4,True,MST_robust_g2,True,16.0,9.0,0.98,0.02,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-09-02,cooling_valve,facility_manager,0.4,True,greedy_cover,True,16.0,9.0,0.98,0.02,0.0,0.0,1.0,0.0,0.0,0.1,0.07500000000000001,Supply Air Temperature Set Point
+MZVAV-2-2,2007-09-02,cooling_valve,facility_manager,0.4,True,template_filled,True,16.0,9.0,0.98,0.02,0.0,0.0,3.0,1.0,0.0,0.4,0.25,Supply Air Temperature; Supply Air Temperature Set Point; Return Air Temperature
+MZVAV-2-2,2007-09-02,cooling_valve,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2215,,,,
+MZVAV-1,2017-02-08,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-02-08,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.191,,,,
+MZVAV-1,2017-02-08,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-02-08,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2085,,,,
+MZVAV-1,2017-02-15,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-02-15,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.216,,,,
+MZVAV-1,2017-02-15,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.99,0.01,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-02-15,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2235,,,,
+MZVAV-1,2017-02-22,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,0.99,0.01,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.95,0.05,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.95,0.05,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.95,0.05,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.95,0.05,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,0.95,0.05,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-02-22,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.1975,,,,
+MZVAV-1,2017-02-22,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.87,0.13,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.65,0.35,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,0.98,0.02,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,0.98,0.02,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,0.98,0.02,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,0.98,0.02,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,0.98,0.02,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-02-22,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.216,,,,
+MZVAV-1,2017-03-01,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-03-01,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.196,,,,
+MZVAV-1,2017-03-01,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-03-01,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2215,,,,
+MZVAV-1,2017-03-08,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-03-08,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.216,,,,
+MZVAV-1,2017-03-08,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-03-08,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.239,,,,
+MZVAV-1,2017-03-15,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-03-15,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.216,,,,
+MZVAV-1,2017-03-15,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,0.15,0.0875,Outdoor Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-03-15,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2115,,,,
+MZVAV-1,2017-05-10,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.87,0.13,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.87,0.13,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.87,0.13,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.87,0.13,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,0.88,0.12,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-05-10,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.21,,,,
+MZVAV-1,2017-05-10,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.6,0.4,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.99,0.01,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-05-10,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,0.99,0.01,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,0.99,0.01,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,0.99,0.01,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,0.99,0.01,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,0.99,0.01,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-05-10,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.224,,,,
+MZVAV-1,2017-05-17,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,0.94,0.06,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.84,0.16,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,technician,0.5,True,MST_robust_g1,False,15.0,15.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-1,2017-05-17,oat_sensor,technician,0.5,True,MST_robust_g2,False,15.0,15.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-1,2017-05-17,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.84,0.16,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,0.99,0.01,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-05-17,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.199,,,,
+MZVAV-1,2017-05-17,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.7,0.3,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.53,0.47,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,0.89,0.11,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,0.89,0.11,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,0.89,0.11,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,0.89,0.11,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,0.89,0.11,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-05-17,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2265,,,,
+MZVAV-1,2017-05-24,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-05-24,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.86,0.14,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-05-24,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.86,0.14,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-05-24,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.86,0.14,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-05-24,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.86,0.14,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-05-24,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,0.86,0.14,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-05-24,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.1995,,,,
+MZVAV-1,2017-05-24,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.98,0.02,0.0,0.0,2.0,0.0,0.0,0.6,0.25,Supply Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-05-24,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.95,0.05,0.0,0.0,3.0,0.0,0.0,0.8999999999999999,0.375,Supply Air Fan Speed; Return Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-05-24,oat_sensor,facility_manager,0.4,True,MST,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-05-24,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-05-24,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-05-24,oat_sensor,facility_manager,0.4,True,greedy_cover,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-05-24,oat_sensor,facility_manager,0.4,True,template_filled,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-05-31,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,0.89,0.11,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-31,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.62,0.38,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-31,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.98,0.02,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-05-31,oat_sensor,technician,0.5,True,MST_robust_g2,False,15.0,15.0,0.0,0.0,0.02,0.98,,,,,,
+MZVAV-1,2017-05-31,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.62,0.38,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-31,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,0.62,0.38,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-05-31,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.208,,,,
+MZVAV-1,2017-05-31,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.98,0.02,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-05-31,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.98,0.02,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-05-31,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,0.8,0.2,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-31,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,0.2,0.8,,,,,,
+MZVAV-1,2017-05-31,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,0.2,0.8,,,,,,
+MZVAV-1,2017-05-31,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,0.8,0.2,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-05-31,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,0.8,0.2,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-05-31,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.218,,,,
+MZVAV-1,2017-06-07,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,0.75,0.25,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-06-07,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.83,0.17,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-06-07,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-06-07,oat_sensor,technician,0.5,True,MST_robust_g2,False,15.0,15.0,0.0,0.0,0.0,1.0,,,,,,
+MZVAV-1,2017-06-07,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.83,0.17,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-06-07,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,0.98,0.02,0.0,0.0,4.0,1.0,1.0,0.8999999999999999,0.425,Outdoor Air Temperature; Mixed Air Temperature; Outdoor Air Damper; Cooling Coil Valve
+MZVAV-1,2017-06-07,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.377,,,,
+MZVAV-1,2017-06-07,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.7,0.3,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-06-07,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-06-07,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,0.54,0.46,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-06-07,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,0.97,0.03,0.0,0.0,2.0,1.0,0.0,0.3,0.175,Supply Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-06-07,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,0.03,0.97,,,,,,
+MZVAV-1,2017-06-07,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,0.54,0.46,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-06-07,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,0.97,0.03,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-06-07,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2135,,,,
+MZVAV-1,2017-06-14,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.88,0.12,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.88,0.12,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.88,0.12,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.88,0.12,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,4.0,1.0,1.0,0.75,0.3875,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-06-14,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.206,,,,
+MZVAV-1,2017-06-14,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.72,0.28,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-06-14,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,0.0,0.75,0.3375,Supply Air Temperature; Outdoor Air Damper; Cooling Coil Valve
+MZVAV-1,2017-06-14,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,0.99,0.01,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-06-14,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2245,,,,
+MZVAV-1,2017-08-09,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-09,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.97,0.03,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-09,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.97,0.03,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-09,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.97,0.03,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-09,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.97,0.03,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-09,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-09,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.201,,,,
+MZVAV-1,2017-08-09,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.91,0.09,0.0,0.0,2.0,1.0,1.0,0.44999999999999996,0.2125,Outdoor Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-09,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.5,0.5,0.0,0.0,3.0,0.0,0.0,0.8999999999999999,0.375,Supply Air Fan Speed; Return Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-08-09,oat_sensor,facility_manager,0.4,True,MST,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-08-09,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-08-09,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-08-09,oat_sensor,facility_manager,0.4,True,greedy_cover,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-08-09,oat_sensor,facility_manager,0.4,True,template_filled,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-08-16,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-16,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.83,0.17,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-16,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,2.0,1.0,1.0,0.44999999999999996,0.2125,Outdoor Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-16,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,2.0,1.0,1.0,0.44999999999999996,0.2125,Outdoor Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-16,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.83,0.17,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-16,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-16,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2045,,,,
+MZVAV-1,2017-08-16,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.89,0.11,0.0,0.0,2.0,1.0,1.0,0.44999999999999996,0.2125,Outdoor Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-16,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.9,0.1,0.0,0.0,4.0,1.0,1.0,1.05,0.4625,Outdoor Air Temperature; Supply Air Fan Speed; Return Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-08-16,oat_sensor,facility_manager,0.4,True,MST,False,15.0,9.0,0.0,0.0,0.95,0.05,,,,,,
+MZVAV-1,2017-08-16,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,0.95,0.05,,,,,,
+MZVAV-1,2017-08-16,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,0.95,0.05,,,,,,
+MZVAV-1,2017-08-16,oat_sensor,facility_manager,0.4,True,greedy_cover,False,15.0,9.0,0.0,0.0,0.95,0.05,,,,,,
+MZVAV-1,2017-08-16,oat_sensor,facility_manager,0.4,True,template_filled,False,15.0,9.0,0.0,0.0,0.95,0.05,,,,,,
+MZVAV-1,2017-08-23,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,0.73,0.27,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-23,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.92,0.08,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-23,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-23,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-23,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.79,0.21,0.0,0.0,2.0,1.0,1.0,0.44999999999999996,0.2125,Outdoor Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-23,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-23,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,2.0,0.362,,,,
+MZVAV-1,2017-08-23,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.97,0.03,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-23,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.89,0.11,0.0,0.0,5.0,1.0,1.0,1.05,0.5125,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature; Supply Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-08-23,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,0.62,0.38,0.0,0.0,2.0,1.0,1.0,0.3,0.175,Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-08-23,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,0.19,0.81,,,,,,
+MZVAV-1,2017-08-23,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,0.19,0.81,,,,,,
+MZVAV-1,2017-08-23,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,0.62,0.38,0.0,0.0,2.0,1.0,1.0,0.3,0.175,Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-08-23,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,0.81,0.19,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-08-23,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,2.0,0.4165,,,,
+MZVAV-1,2017-08-30,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-30,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-30,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-30,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-30,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-08-30,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-30,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.188,,,,
+MZVAV-1,2017-08-30,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.61,0.39,0.0,0.0,2.0,1.0,1.0,0.44999999999999996,0.2125,Outdoor Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-08-30,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,0.0,0.0,0.8999999999999999,0.375,Supply Air Fan Speed; Return Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-08-30,oat_sensor,facility_manager,0.4,True,MST,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-08-30,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-08-30,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-08-30,oat_sensor,facility_manager,0.4,True,greedy_cover,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-08-30,oat_sensor,facility_manager,0.4,True,template_filled,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-06,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-06,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-06,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-06,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-06,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-06,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-09-06,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.1835,,,,
+MZVAV-1,2017-09-06,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.34,0.66,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-06,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,0.0,0.0,0.8999999999999999,0.375,Supply Air Fan Speed; Return Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-09-06,oat_sensor,facility_manager,0.4,True,MST,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-06,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-06,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-06,oat_sensor,facility_manager,0.4,True,greedy_cover,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-06,oat_sensor,facility_manager,0.4,True,template_filled,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-13,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-13,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.96,0.04,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-13,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.96,0.04,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-13,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.96,0.04,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-13,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.96,0.04,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-09-13,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-09-13,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.197,,,,
+MZVAV-1,2017-09-13,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.84,0.16,0.0,0.0,2.0,0.0,0.0,0.6,0.25,Supply Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-09-13,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.68,0.32,0.0,0.0,4.0,0.0,0.0,1.05,0.4625,Return Air Temperature; Supply Air Fan Speed; Return Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-09-13,oat_sensor,facility_manager,0.4,True,MST,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-13,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-13,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-13,oat_sensor,facility_manager,0.4,True,greedy_cover,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-09-13,oat_sensor,facility_manager,0.4,True,template_filled,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-11-08,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.93,0.07,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.93,0.07,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.93,0.07,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.93,0.07,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,0.93,0.07,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-11-08,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2055,,,,
+MZVAV-1,2017-11-08,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-11-08,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-11-08,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-11-08,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2355,,,,
+MZVAV-1,2017-11-15,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.88,0.12,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.88,0.12,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.88,0.12,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.88,0.12,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,0.9,0.1,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-11-15,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.2085,,,,
+MZVAV-1,2017-11-15,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.52,0.48,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.96,0.04,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-11-15,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,0.98,0.02,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,0.98,0.02,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,0.98,0.02,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,0.98,0.02,0.0,0.0,1.0,1.0,0.0,0.15,0.0875,Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,0.98,0.02,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-11-15,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.2195,,,,
+MZVAV-1,2017-11-22,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,0.99,0.01,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-11-22,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.94,0.06,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-11-22,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.94,0.06,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-11-22,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.94,0.06,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-11-22,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.94,0.06,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-11-22,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,0.94,0.06,0.0,0.0,3.0,1.0,1.0,0.6,0.3,Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-11-22,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.21,,,,
+MZVAV-1,2017-11-22,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.67,0.33,0.0,0.0,1.0,0.0,0.0,0.3,0.125,Cooling Coil Valve
+MZVAV-1,2017-11-22,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,0.49,0.51,0.0,0.0,2.0,0.0,0.0,0.6,0.25,Supply Air Fan Speed; Cooling Coil Valve
+MZVAV-1,2017-11-22,oat_sensor,facility_manager,0.4,True,MST,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-11-22,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-11-22,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-11-22,oat_sensor,facility_manager,0.4,True,greedy_cover,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-11-22,oat_sensor,facility_manager,0.4,True,template_filled,False,15.0,9.0,0.0,0.0,1.0,0.0,,,,,,
+MZVAV-1,2017-11-29,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Outdoor Air Damper
+MZVAV-1,2017-11-29,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,0.86,0.14,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Outdoor Air Damper
+MZVAV-1,2017-11-29,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,0.99,0.01,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-11-29,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,0.99,0.01,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-11-29,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,0.86,0.14,0.0,0.0,1.0,1.0,0.0,0.3,0.125,Outdoor Air Damper
+MZVAV-1,2017-11-29,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,4.0,1.0,1.0,0.8999999999999999,0.425,Outdoor Air Temperature; Mixed Air Temperature; Outdoor Air Damper; Cooling Coil Valve
+MZVAV-1,2017-11-29,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.178,,,,
+MZVAV-1,2017-11-29,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.73,0.27,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-11-29,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,3.0,1.0,0.0,0.6,0.3,Supply Air Temperature; Mixed Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-11-29,oat_sensor,facility_manager,0.4,True,MST,False,15.0,9.0,0.0,0.0,0.43,0.57,,,,,,
+MZVAV-1,2017-11-29,oat_sensor,facility_manager,0.4,True,MST_robust_g1,False,15.0,9.0,0.0,0.0,0.43,0.57,,,,,,
+MZVAV-1,2017-11-29,oat_sensor,facility_manager,0.4,True,MST_robust_g2,False,15.0,9.0,0.0,0.0,0.43,0.57,,,,,,
+MZVAV-1,2017-11-29,oat_sensor,facility_manager,0.4,True,greedy_cover,False,15.0,9.0,0.0,0.0,0.43,0.57,,,,,,
+MZVAV-1,2017-11-29,oat_sensor,facility_manager,0.4,True,template_filled,False,15.0,9.0,0.0,0.0,0.43,0.57,,,,,,
+MZVAV-1,2017-12-06,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,4.0,1.0,1.0,0.75,0.3875,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-12-06,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.189,,,,
+MZVAV-1,2017-12-06,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.84,0.16,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-12-06,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-12-06,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.233,,,,
+MZVAV-1,2017-12-13,oat_sensor,technician,0.3,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,technician,0.5,True,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,technician,0.5,True,MST_robust_g1,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,technician,0.5,True,MST_robust_g2,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,technician,0.5,True,greedy_cover,True,15.0,15.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,technician,0.5,True,template_filled,True,15.0,15.0,1.0,0.0,0.0,0.0,4.0,1.0,1.0,0.75,0.3875,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature; Cooling Coil Valve
+MZVAV-1,2017-12-13,oat_sensor,technician,0.5,True,random_same_size,True,,,,,,,1.0,0.1985,,,,
+MZVAV-1,2017-12-13,oat_sensor,technician,0.7,False,MST,True,15.0,15.0,0.98,0.02,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,technician,0.9,False,MST,True,15.0,15.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,0.44999999999999996,0.2125,Supply Air Temperature; Outdoor Air Damper
+MZVAV-1,2017-12-13,oat_sensor,facility_manager,0.4,True,MST,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,facility_manager,0.4,True,MST_robust_g1,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,facility_manager,0.4,True,MST_robust_g2,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,facility_manager,0.4,True,greedy_cover,True,15.0,9.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.15,0.0875,Supply Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,facility_manager,0.4,True,template_filled,True,15.0,9.0,1.0,0.0,0.0,0.0,3.0,1.0,1.0,0.44999999999999996,0.26249999999999996,Supply Air Temperature; Outdoor Air Temperature; Mixed Air Temperature
+MZVAV-1,2017-12-13,oat_sensor,facility_manager,0.4,True,random_same_size,True,,,,,,,1.0,0.212,,,,

@@ -45,7 +45,7 @@ class SolverResult:
 def solve_mst_scip(u, p, c, admissible, tau, weights, time_limit=60.0, gap_limit=0.0,
                    threads=1, seed=0, start=None, privacy="exp",
                    cost_scale=REF_COST, card_scale=REF_ITEMS, utility="product",
-                   robust_gamma=None, deviation=None) -> SolverResult:
+                   robust_gamma=None, deviation=None, groups=None) -> SolverResult:
     """start: optional iterable of item indices used as an initial feasible solution.
     privacy: "exp" writes P = 1 - exp(-y) (mixed-integer nonlinear program);
              "chain" linearizes the product exactly, q_k = q_{k-1} (1 - p_k x_k), with
@@ -99,10 +99,16 @@ def solve_mst_scip(u, p, c, admissible, tau, weights, time_limit=60.0, gap_limit
         w = {i: cw(u[i]) for i in adm}
         d = {i: max(0.0, w[i] - cw(max(0.0, u[i] - deviation[i]))) for i in adm}
         zr = m.addVar(lb=0.0, name="zr")
-        r = {i: m.addVar(lb=0.0, name=f"r{i}") for i in adm}
-        for i in adm:
-            m.addCons(zr + r[i] >= d[i] * x[i])
-        m.addCons(quicksum(w[i] * x[i] for i in adm) - robust_gamma * zr - quicksum(r[i] for i in adm) >= W)
+        if groups is None:
+            r = {i: m.addVar(lb=0.0, name=f"r{i}") for i in adm}
+            for i in adm:
+                m.addCons(zr + r[i] >= d[i] * x[i])
+        else:                     # Gamma counts groups of items whose errors are correlated
+            gs = sorted({groups[i] for i in adm})
+            r = {g: m.addVar(lb=0.0, name=f"r{g}") for g in gs}
+            for g in gs:
+                m.addCons(zr + r[g] >= quicksum(d[i] * x[i] for i in adm if groups[i] == g))
+        m.addCons(quicksum(w[i] * x[i] for i in adm) - robust_gamma * zr - quicksum(r.values()) >= W)
     elif utility == "additive":
         m.addCons(quicksum(u[i] * x[i] for i in adm) >= tau)
     elif tau >= 1.0:

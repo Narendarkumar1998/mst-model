@@ -1,7 +1,8 @@
 """
 Figures of the article. Plain lines and bars only.
 
-  figures/fig_case_study.pdf   feasibility against threshold per role; robustness to estimation error by rule
+  figures/fig_case_study.pdf   feasibility against threshold per role; silent failures against unnecessary
+                               escalations for robust MST and the greedy rule with a raised threshold
   figures/fig_robustness.pdf   nominal against robust selection on synthetic pools with estimation noise
 
 Usage: python paper_scripts/make_figures.py
@@ -64,22 +65,27 @@ def fig_case_study():
     a.legend(loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=3, fontsize=6.5, handlelength=2.2,
              columnspacing=1.0)
     b = ax[1]
-    v = nd[nd.variant != "release"]
-    rules = [("template", "Role template"), ("ratio", "Utility per cost"), ("MST", "MST (nominal)"),
-             ("robust_g1", "Robust MST, $\\Gamma$ = 1"), ("robust_g2", "Robust MST, $\\Gamma$ = 2"),
-             ("robust_gbox", "Robust MST, box")]
-    vals = [100 * v[(v.variant == k) & v.returned.astype(bool)].suff_prob.mean() for k, _ in rules]
-    y = np.arange(len(rules))
-    b.barh(y, vals, color=["#b5b4ae", "#b5b4ae", "#2a78d6", "#1c5cab", "#1c5cab", "#1c5cab"], height=0.6)
-    for yy, vv in zip(y, vals):
-        b.text(vv + 1, yy, f"{int(vv + 0.5)}", va="center", fontsize=6.6, color=INK)
-    b.set_yticks(y, [l for _, l in rules], fontsize=6.8)
-    b.invert_yaxis()
-    b.set_xlim(0, 105)
-    b.set_xlabel("Disclosures still sufficient across bootstrap refits (%)")
-    b.grid(axis="x", color=GRID, lw=0.5)
+    u = pd.read_csv(CASE / "revision_unified.csv")
+    rates = u.groupby("method")[["silent_failure", "esc_unnecessary"]].mean() * 100
+    lines = [
+        (["MST"] + [f"MST_robust_g{g}_q0.10" for g in (1, 2, 3, "box")], "Robust MST, $\\Gamma$ = 0 to box",
+         "#1c5cab", "-"),
+        (["greedy_cover"] + [f"greedy_margin{m}_strict" for m in (25, 50, 100, 150, 200)],
+         "Greedy, raised threshold, escalating", "#eb6834", "--"),
+        (["greedy_cover"] + [f"greedy_margin{m}" for m in (25, 50, 100, 150, 200)],
+         "Greedy, raised threshold, fallback", "#8a8984", ":"),
+    ]
+    for ms, lab, col, ls in lines:
+        r = rates.loc[ms]
+        b.plot(r.esc_unnecessary, r.silent_failure, color=col, ls=ls, lw=1.5, label=lab)
+    b.set_xlabel("Unnecessary escalations (%)")
+    b.set_ylabel("Silent failures (%)")
+    b.set_xlim(left=0)
+    b.set_ylim(bottom=0)
+    b.grid(color=GRID, lw=0.5)
     b.set_axisbelow(True)
-    title(b, "b", "Robustness to estimation error")
+    title(b, "b", "Silent failures against escalations")
+    b.legend(loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=1, fontsize=6.5, handlelength=2.6)
     fig.tight_layout(w_pad=1.5)
     save(fig, "fig_case_study")
 
